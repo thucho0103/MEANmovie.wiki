@@ -1,5 +1,5 @@
 ## Authorization : Bearer + token
-###lấy danh sách bài viết 
+# lấy danh sách bài viết 
  route /post/get-all  method : get
  {
     "status": 200,
@@ -20,7 +20,7 @@
     ],
     "message": "success"
 }
- ###up ảnh lấy link trả về 
+ # up ảnh lấy link trả về 
  route /post/upload-image  method : post
  body :
  {
@@ -31,7 +31,7 @@
     "data": null,
     "message": "success"
 }
- ###up bài
+ # up bài
  route /post/create  method : post
  body :
  {
