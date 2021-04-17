@@ -1,4 +1,4 @@
-*## Authorization : Bearer + token
+## Authorization : Bearer + token
 # lấy danh sách bài viết 
  * route /post/get-all  method : 
 **GET**
