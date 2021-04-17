@@ -28,7 +28,7 @@
 ```json
  body :
  {
-   "img" : url
+   "img" : "url"
  }
  {
     "status": 200,
