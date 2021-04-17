@@ -1,6 +1,7 @@
 *## Authorization : Bearer + token
 # lấy danh sách bài viết 
  * route /post/get-all  method : get
+```json
  {
     "status": 200,   "data": [
         {
@@ -19,6 +20,7 @@
     ],
     "message": "success"
 }
+```
  # up ảnh lấy link trả về 
  route /post/upload-image  method : post
  body :
