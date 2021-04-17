@@ -1,6 +1,6 @@
 ## Authorization : Bearer + token
 ## lấy danh sách bài viết 
-*route /post/get-all  method : 
+* route /post/get-all  method : 
 **GET**
 ```json
  {
@@ -23,7 +23,7 @@
 }
 ```
 ## up ảnh lấy link trả về 
-*route /post/upload-image  method : 
+* route /post/upload-image  method : 
 **POST**
 ```json
  body :
@@ -37,7 +37,7 @@
 }
 ```
 ## up bài
-*route /post/create  method : 
+* route /post/create  method : 
 **POST**
 ```json
  body :
