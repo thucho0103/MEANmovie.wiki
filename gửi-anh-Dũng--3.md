@@ -42,8 +42,7 @@
 ```json
  body :
  {
-    "content": "bai post dau tien",
-    "description": "mo ta bai post",
+    "title": "bai post dau tien",
     "content": "content bai post",
      "phone_number" : "0905123456",
     "list_pictures": [
