@@ -44,11 +44,18 @@
  {
     "content": "bai post dau tien",
     "description": "mo ta bai post",
+    "content": "content bai post",
+     "phone_number" : "0905123456",
     "list_pictures": [
         "https://res.cloudinary.com/teadragon/image/upload/v1615949422/kx3xx6wdqwgnwwjdb2gk.jpg",
         "https://res.cloudinary.com/teadragon/image/upload/v1615949422/kx3xx6wdqwgnwwjdb2gk.jpg",
         "https://res.cloudinary.com/teadragon/image/upload/v1615949422/kx3xx6wdqwgnwwjdb2gk.jpg"
-    ]
+    ],
+    "company_name" : "ten cong ty",
+    "device_name" : "ten cua may",
+    "status" : "trang thai",
+    "capacity" : "dung luong",
+    "address" : "dia chi",
  }
  {
     "status": 200,
