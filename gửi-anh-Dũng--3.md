@@ -54,7 +54,7 @@
     "device_name" : "ten cua may",
     "status" : "trang thai",
     "capacity" : "dung luong",
-    "address" : "dia chi",
+    "address" : "dia chi"
  }
  {
     "status": 200,
