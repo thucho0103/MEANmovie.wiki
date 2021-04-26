@@ -41,24 +41,61 @@
 **POST**
 ```json
  body :
- {
-    "title": "bai post dau tien",
-    "content": "content bai post",
-     "phone_number" : "0905123456",
-    "list_pictures": [
-        "https://res.cloudinary.com/teadragon/image/upload/v1615949422/kx3xx6wdqwgnwwjdb2gk.jpg",
-        "https://res.cloudinary.com/teadragon/image/upload/v1615949422/kx3xx6wdqwgnwwjdb2gk.jpg",
-        "https://res.cloudinary.com/teadragon/image/upload/v1615949422/kx3xx6wdqwgnwwjdb2gk.jpg"
+{
+    "title": "Honda Vario 125 t10 2020 chạy 800km chính chủ bstp",
+    "images": [
+        "https://cdn.chotot.com/Zo4M6spUf5K0JT0u4sh_pjQIxebt46odJEnt7XAKQu0/preset:view/plain/3db13294900829e26648c383a8c31e03-2716897610569815061.jpg",
+        "https://cdn.chotot.com/HeYFzJOxBFku3iiWGG-n54eBiMd2G29ZWLkPHdzl3sY/preset:view/plain/962f4d886d23e043352761ac1dfb1302-2716897608937815364.jpg",
+        "https://cdn.chotot.com/IrTynbr4gg3x3qAd5xyirhFlMmsFHosR6FeC1N4jUE0/preset:view/plain/6eb85b23d87801a17604cf8ce32ed7e7-2716897608553990061.jpg",
+        "https://cdn.chotot.com/HeYFzJOxBFku3iiWGG-n54eBiMd2G29ZWLkPHdzl3sY/preset:view/plain/962f4d886d23e043352761ac1dfb1302-2716897608937815364.jpg"
     ],
-    "company_name" : "ten cong ty",
-    "device_name" : "ten cua may",
-    "status" : "trang thai",
-    "capacity" : "dung luong",
-    "address" : "dia chi"
- }
- {
+    "price": "39.700.000",
+    "content": "vario tháng 10 2020 xe chạy được 800km xe như mới ko trầy chính chủ xem xe tại nhà a c e nào mua được công chứng liền",
+    "details": {
+        "brand": "Honda",
+        "model": "Vario",
+        "production_location": "Nhập khẩu",
+        "km_used": "800",
+        "status": "Đã sử dụng",
+        "fuel": "Xăng",
+        "capacity": "",
+        "color": ""
+    },
+    "phone_number":"0702588767",
+    "address": "470/17 Tô Ký, Quận 12, TP HCM"
+}
+```
+Respone:
+```json
+{
     "status": 200,
-    "data": null,
+    "data": {
+        "images": [
+            "https://cdn.chotot.com/Zo4M6spUf5K0JT0u4sh_pjQIxebt46odJEnt7XAKQu0/preset:view/plain/3db13294900829e26648c383a8c31e03-2716897610569815061.jpg",
+            "https://cdn.chotot.com/HeYFzJOxBFku3iiWGG-n54eBiMd2G29ZWLkPHdzl3sY/preset:view/plain/962f4d886d23e043352761ac1dfb1302-2716897608937815364.jpg",
+            "https://cdn.chotot.com/IrTynbr4gg3x3qAd5xyirhFlMmsFHosR6FeC1N4jUE0/preset:view/plain/6eb85b23d87801a17604cf8ce32ed7e7-2716897608553990061.jpg",
+            "https://cdn.chotot.com/HeYFzJOxBFku3iiWGG-n54eBiMd2G29ZWLkPHdzl3sY/preset:view/plain/962f4d886d23e043352761ac1dfb1302-2716897608937815364.jpg"
+        ],
+        "_id": "6086bdf54117ab31d81b65ef",
+        "title": "Honda Vario 125 t10 2020 chạy 800km chính chủ bstp",
+        "price": "39.700.000",
+        "content": "vario tháng 10 2020 xe chạy được 800km xe như mới ko trầy chính chủ xem xe tại nhà a c e nào mua được công chứng liền",
+        "details": {
+            "brand": "Honda",
+            "model": "Vario",
+            "production_location": "Nhập khẩu",
+            "km_used": 800,
+            "status": "Đã sử dụng",
+            "fuel": "Xăng",
+            "capacity": "",
+            "color": ""
+        },
+        "phone_number": "0702588767",
+        "address": "470/17 Tô Ký, Quận 12, TP HCM",
+        "user_id": "608689a0364a390015116ea2",
+        "date_upload": "2021-04-26T13:19:49.549Z",
+        "__v": 0
+    },
     "message": "success"
 }
 ```
