@@ -93,8 +93,7 @@ Respone:
         "phone_number": "0702588767",
         "address": "470/17 Tô Ký, Quận 12, TP HCM",
         "user_id": "608689a0364a390015116ea2",
-        "date_upload": "2021-04-26T13:19:49.549Z",
-        "__v": 0
+        "date_upload": "2021-04-26T13:19:49.549Z"
     },
     "message": "success"
 }
