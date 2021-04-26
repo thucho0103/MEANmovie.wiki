@@ -32,7 +32,7 @@
  }
  {
     "status": 200,
-    "data": null,
+    "data": "", \\link ảnh
     "message": "success"
 }
 ```
