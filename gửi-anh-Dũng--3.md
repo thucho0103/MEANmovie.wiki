@@ -43,6 +43,7 @@
  body :
 {
     "title": "Honda Vario 125 t10 2020 chạy 800km chính chủ bstp",
+    "type" : "1"
     "images": [
         "https://cdn.chotot.com/Zo4M6spUf5K0JT0u4sh_pjQIxebt46odJEnt7XAKQu0/preset:view/plain/3db13294900829e26648c383a8c31e03-2716897610569815061.jpg",
         "https://cdn.chotot.com/HeYFzJOxBFku3iiWGG-n54eBiMd2G29ZWLkPHdzl3sY/preset:view/plain/962f4d886d23e043352761ac1dfb1302-2716897608937815364.jpg",
@@ -78,7 +79,8 @@ Respone:
         ],
         "_id": "6086bdf54117ab31d81b65ef",
         "title": "Honda Vario 125 t10 2020 chạy 800km chính chủ bstp",
-        "price": "39.700.000",
+        "type" : "1"
+        "price": "39700000",
         "content": "vario tháng 10 2020 xe chạy được 800km xe như mới ko trầy chính chủ xem xe tại nhà a c e nào mua được công chứng liền",
         "details": {
             "brand": "Honda",
@@ -93,6 +95,8 @@ Respone:
         "phone_number": "0702588767",
         "address": "470/17 Tô Ký, Quận 12, TP HCM",
         "user_id": "608689a0364a390015116ea2",
+"first_name": "name",
+"last_name": "last_name",
         "date_upload": "2021-04-26T13:19:49.549Z"
     },
     "message": "success"
