@@ -24,11 +24,11 @@
 ```
 ## up ảnh lấy link trả về 
 * route /post/upload-image  method : 
-**POST**
+**POST** form-data multipart
 ```json
  body :
  {
-   "img" : "url"
+   "image" : "url"
  }
  {
     "status": 200,
