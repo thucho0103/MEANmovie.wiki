@@ -36,6 +36,16 @@
     "message": "success"
 }
 ```
+## tìm ảnh theo tên
+* route /post/get-image  method : 
+**GET** param file_name
+```json
+{
+    "status": 200,
+    "data": "", "link ảnh"
+    "message": "success"
+}
+```
 ## up bài
 * route /post/create  method : 
 **POST**
