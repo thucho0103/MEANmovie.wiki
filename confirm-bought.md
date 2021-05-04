@@ -1,11 +1,10 @@
 ## Authorization : Bearer + token
 * route /post/confirm-bought
 **method : POST**
+body
 ```json 
 {
-body:{
-    "_id":"6090c717ace0a019747eed9f"
-}
+"_id":"6090c717ace0a019747eed9f"
 }```
 **Respone**
 ```json
