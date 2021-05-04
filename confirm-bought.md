@@ -1,6 +1,7 @@
 ## Authorization : Bearer + token
 * route /post/confirm-bought
 **method : POST**
+
 *body*
 ```json 
 {
