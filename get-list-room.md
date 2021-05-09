@@ -1,6 +1,7 @@
 ## Authorization : Bearer + token
-* route user/create-room
+* route user/get-list-room
 **method : GET**
+
 **Respone**
 ```json
  {
