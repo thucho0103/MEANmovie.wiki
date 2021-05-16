@@ -1,7 +1,7 @@
 ## Authorization : Bearer + token
 * route /user/update-avatar
 **method : POST**
-**Respone**
+**Request**
 ```json
  {
     "status": 200,
